@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:TrailRunLogger.Models"
+             xmlns:viewModels="clr-namespace:TrailRunLogger.ViewModels"
+             x:Class="TrailRunLogger.Views.TagsPage"
+             x:DataType="viewModels:TagsViewModel"
+             Title="{Binding Title}">
+    <Grid Padding="16"
+          RowDefinitions="Auto,Auto,*,Auto"
+          RowSpacing="12">
+        <Entry Grid.Row="0"
+               Placeholder="New tag name"
+               Text="{Binding NewTagName}" />
+
+        <Button Grid.Row="1"
+                Text="Add Tag"
+                Clicked="OnAddClicked" />
+
+        <CollectionView Grid.Row="2"
+                        ItemsSource="{Binding Tags}"
+                        EmptyView="No tags yet.">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Tag">
+                    <Border StrokeThickness="1"
+                            Stroke="{StaticResource Gray300}"
+                            StrokeShape="RoundRectangle 10"
+                            Padding="12"
+                            Margin="0,0,0,8">
+                        <HorizontalStackLayout Spacing="10">
+                            <Label Text="{Binding Name}"
+                                   VerticalOptions="Center"
+                                   HorizontalOptions="Start" />
+                            <Button Text="Edit"
+                                    Clicked="OnEditClicked"
+                                    CommandParameter="{Binding Id}" />
+                            <Button Text="Delete"
+                                    Clicked="OnDeleteClicked"
+                                    CommandParameter="{Binding Id}" />
+                        </HorizontalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label Grid.Row="3"
+               Text="{Binding ErrorMessage}"
+               TextColor="Red" />
+    </Grid>
+</ContentPage>

@@ -1,0 +1,72 @@
+Date,Name,Type,DistanceKm,ElevationGainM,DurationMinutes,EffortRating,Notes,Tags
+2025-01-04,Home 5K baseline,Run,5.02,32,31,Medium,Easy winter baseline,Home 5K;Road;Morning
+2025-01-11,Luzanky loop easy,Run,7.86,58,50,Easy,Relaxed park loop,Luzanky Loop;Park;Easy
+2025-01-19,Forest climb walk,Hike,10.40,420,142,Medium,Cold forest climb,Forest Climb;Hike;Elevation
+2025-01-26,Campus tempo trial,Run,6.15,44,36,Hard,First tempo attempt,Campus Tempo;Road;Tempo
+2025-02-02,Brno lake long run,Run,14.20,165,91,Medium,Steady long run,Brno Lake Loop;Long Run;Trail
+2025-02-08,Home 5K repeat,Run,5.05,30,30,Medium,Smoother pacing,Home 5K;Road;Morning
+2025-02-16,City recovery jog,Run,4.20,20,28,VeryEasy,Recovery day,Recovery;Road;Easy
+2025-02-23,Forest climb repeat,Hike,10.65,438,136,Medium,Bolder pace uphill,Forest Climb;Hike;Elevation
+2025-03-02,Luzanky loop steady,Run,7.92,61,48,Medium,Good rhythm,Luzanky Loop;Park;Steady
+2025-03-09,Campus tempo sharper,Run,6.12,43,34,Hard,Better final km,Campus Tempo;Road;Tempo
+2025-03-16,Reservoir hike,Hike,12.30,510,168,Hard,Long muddy trail,Reservoir Trail;Hike;Elevation
+2025-03-23,Home 5K faster,Run,5.01,31,28,Hard,Progress check,Home 5K;Road;Morning
+2025-03-30,Brno lake long run windy,Run,14.05,160,89,Medium,Windy but controlled,Brno Lake Loop;Long Run;Trail
+2025-04-06,Luzanky loop intervals,Run,7.88,57,45,Hard,Faster middle section,Luzanky Loop;Park;Intervals
+2025-04-13,Trail race simulation,Race,9.80,310,58,Hard,Practice race effort,Trail Race Prep;Trail;Race
+2025-04-20,Forest climb spring,Hike,10.50,432,129,Medium,Dry trail helped,Forest Climb;Hike;Elevation
+2025-04-27,Campus tempo controlled,Run,6.18,45,33,Hard,Controlled hard effort,Campus Tempo;Road;Tempo
+2025-05-04,Home 5K spring,Run,5.03,32,27,Hard,Best home route yet,Home 5K;Road;Morning
+2025-05-11,Brno lake progression,Run,14.30,168,86,Hard,Fast final 3 km,Brno Lake Loop;Long Run;Trail
+2025-05-18,Easy recovery loop,Run,4.50,18,29,VeryEasy,Legs tired,Recovery;Road;Easy
+2025-05-25,Luzanky loop warm,Run,7.91,59,46,Medium,Warm afternoon,Luzanky Loop;Park;Steady
+2025-06-01,Forest ridge hike,Hike,13.80,620,182,Hard,Long ridge section,Forest Ridge;Hike;Elevation
+2025-06-08,Campus tempo hot,Run,6.10,43,35,Hard,Heat made it harder,Campus Tempo;Road;Tempo
+2025-06-15,Home 5K summer,Run,5.00,30,26,Hard,Strong finish,Home 5K;Road;Morning
+2025-06-22,Brno lake easy long,Run,14.10,162,92,Easy,Kept effort low,Brno Lake Loop;Long Run;Trail
+2025-06-29,Local 10K race,Race,10.00,84,53,Max,Hard race effort,City 10K;Race;Road
+2025-07-06,Luzanky loop humid,Run,7.90,60,49,Medium,Humid morning,Luzanky Loop;Park;Morning
+2025-07-13,Forest climb summer,Hike,10.55,435,132,Medium,Steady climb,Forest Climb;Hike;Elevation
+2025-07-20,Campus tempo peak,Run,6.16,44,32,Hard,Best tempo pace,Campus Tempo;Road;Tempo
+2025-07-27,Home 5K tired,Run,5.04,31,29,Medium,Tired legs,Home 5K;Road;Morning
+2025-08-03,Brno lake trail,Run,14.25,170,88,Medium,Good trail flow,Brno Lake Loop;Long Run;Trail
+2025-08-10,Recovery park jog,Run,4.80,25,31,VeryEasy,Very relaxed,Recovery;Park;Easy
+2025-08-17,Reservoir trail hike,Hike,12.45,520,160,Hard,Better than March,Reservoir Trail;Hike;Elevation
+2025-08-24,Luzanky loop quick,Run,7.87,58,44,Hard,Felt light,Luzanky Loop;Park;Steady
+2025-08-31,Evening city run,Run,8.40,70,52,Medium,Evening steady run,City Loop;Road;Evening
+2025-09-07,Home 5K autumn,Run,5.02,31,26,Hard,Consistent pacing,Home 5K;Road;Morning
+2025-09-14,Campus tempo autumn,Run,6.14,44,33,Hard,Solid threshold run,Campus Tempo;Road;Tempo
+2025-09-21,Trail race actual,Race,9.90,315,55,Max,Race day effort,Trail Race Prep;Trail;Race
+2025-09-28,Forest climb autumn,Hike,10.60,440,126,Medium,Best climb time,Forest Climb;Hike;Elevation
+2025-10-05,Brno lake long autumn,Run,14.18,166,85,Hard,Very strong long run,Brno Lake Loop;Long Run;Trail
+2025-10-12,Luzanky loop leaves,Run,7.93,60,47,Medium,Slippery leaves,Luzanky Loop;Park;Steady
+2025-10-19,Home 5K cold,Run,5.01,30,27,Medium,Cold start,Home 5K;Road;Morning
+2025-10-26,Forest ridge long hike,Hike,14.20,650,178,Hard,Long day out,Forest Ridge;Hike;Elevation
+2025-11-02,Campus tempo late season,Run,6.12,43,34,Hard,Hard but steady,Campus Tempo;Road;Tempo
+2025-11-09,City 10K tuneup,Run,10.05,82,56,Hard,Tuneup before race,City 10K;Road;Tempo
+2025-11-16,Local 10K race repeat,Race,10.00,85,51,Max,Better than June,City 10K;Race;Road
+2025-11-23,Brno lake base run,Run,14.00,160,90,Medium,Base miles,Brno Lake Loop;Long Run;Trail
+2025-11-30,Luzanky winter prep,Run,7.89,58,48,Medium,Back to steady work,Luzanky Loop;Park;Morning
+2025-12-07,Home 5K winter check,Run,5.02,32,28,Medium,Winter check-in,Home 5K;Road;Morning
+2025-12-14,Forest climb winter,Hike,10.40,425,140,Medium,Snow in upper section,Forest Climb;Hike;Elevation
+2025-12-21,Campus tempo year end,Run,6.15,44,33,Hard,Last tempo of year,Campus Tempo;Road;Tempo
+2025-12-28,Year end long run,Run,15.20,190,98,Medium,Longest run of sample,Year End;Long Run;Trail
+2026-01-04,Home 5K new year,Run,5.03,31,27,Medium,New year baseline,Home 5K;Road;Morning
+2026-01-11,Luzanky loop new year,Run,7.91,59,46,Medium,Good start,Luzanky Loop;Park;Steady
+2026-01-18,Forest climb new year,Hike,10.55,438,130,Medium,Frozen trail,Forest Climb;Hike;Elevation
+2026-01-25,Campus tempo new year,Run,6.13,43,32,Hard,Strong tempo,Campus Tempo;Road;Tempo
+2026-02-01,Brno lake winter long,Run,14.15,164,87,Medium,Controlled winter long run,Brno Lake Loop;Long Run;Trail
+2026-02-08,Home 5K progress,Run,5.01,30,25,Hard,Fastest home run,Home 5K;Road;Morning
+2026-02-15,Recovery snow jog,Run,4.40,22,30,VeryEasy,Snowy recovery,Recovery;Road;Easy
+2026-02-22,Luzanky loop tempo,Run,7.90,58,43,Hard,Fastest park loop,Luzanky Loop;Park;Tempo
+2026-03-01,Reservoir hike spring,Hike,12.50,515,154,Hard,Good improvement,Reservoir Trail;Hike;Elevation
+2026-03-08,Campus tempo benchmark,Run,6.14,44,31,Hard,Best tempo benchmark,Campus Tempo;Road;Tempo
+2026-03-15,City 10K benchmark,Run,10.02,83,54,Hard,Strong benchmark,City 10K;Road;Tempo
+2026-03-22,Trail race prep 2026,Race,9.85,312,53,Max,Faster race prep,Trail Race Prep;Trail;Race
+2026-03-29,Brno lake spring long,Run,14.25,168,84,Hard,Best lake route yet,Brno Lake Loop;Long Run;Trail
+2026-04-05,Forest climb best,Hike,10.58,440,122,Hard,Best climb performance,Forest Climb;Hike;Elevation
+2026-04-12,Home 5K tuneup,Run,5.00,31,25,Hard,Close to best,Home 5K;Road;Morning
+2026-04-19,Luzanky loop spring fast,Run,7.92,60,43,Hard,Fast park loop,Luzanky Loop;Park;Tempo
+2026-04-26,Campus tempo spring,Run,6.16,45,31,Hard,Very controlled,Campus Tempo;Road;Tempo
+2026-05-03,Brno lake final sample,Run,14.30,170,83,Hard,Fastest lake route,Brno Lake Loop;Long Run;Trail
+2026-05-10,Forest ridge final sample,Hike,14.00,640,170,Hard,Strong hike finish,Forest Ridge;Hike;Elevation

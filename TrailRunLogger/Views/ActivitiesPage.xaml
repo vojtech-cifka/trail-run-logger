@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:TrailRunLogger.Models"
+             xmlns:viewModels="clr-namespace:TrailRunLogger.ViewModels"
+             x:Class="TrailRunLogger.Views.ActivitiesPage"
+             x:DataType="viewModels:ActivitiesViewModel"
+             Title="{Binding Title}">
+    <Grid Padding="16"
+          RowDefinitions="Auto,Auto,Auto,Auto,*,Auto"
+          RowSpacing="12">
+        <Picker Grid.Row="0"
+                Title="Year"
+                ItemsSource="{Binding YearOptions}"
+                SelectedItem="{Binding SelectedYear, Mode=TwoWay}"
+                SelectedIndexChanged="OnFilterChanged" />
+
+        <Picker Grid.Row="1"
+                Title="Month"
+                ItemsSource="{Binding MonthOptions}"
+                SelectedItem="{Binding SelectedMonth, Mode=TwoWay}"
+                SelectedIndexChanged="OnFilterChanged" />
+
+        <Picker Grid.Row="2"
+                Title="Type"
+                ItemsSource="{Binding TypeOptions}"
+                SelectedItem="{Binding SelectedType, Mode=TwoWay}"
+                SelectedIndexChanged="OnFilterChanged" />
+
+        <Picker Grid.Row="3"
+                Title="Tag"
+                ItemsSource="{Binding TagOptions}"
+                ItemDisplayBinding="{Binding Name}"
+                SelectedItem="{Binding SelectedTag, Mode=TwoWay}"
+                SelectedIndexChanged="OnFilterChanged" />
+
+        <CollectionView Grid.Row="4"
+                        ItemsSource="{Binding Activities}"
+                        EmptyView="No activities yet. Tap Add Activity to create one.">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Activity">
+                    <Border StrokeThickness="1"
+                            Stroke="{StaticResource Gray300}"
+                            StrokeShape="RoundRectangle 10"
+                            Padding="12"
+                            Margin="0,0,0,8">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="{Binding Name}"
+                                   Style="{StaticResource Headline}" />
+                            <Label Text="{Binding Date}" />
+                            <Label Text="{Binding Type}" />
+                            <Label Text="{Binding LocationName, StringFormat='Location: {0}'}" />
+                            <Label Text="{Binding DistanceKm, StringFormat='Distance: {0} km'}" />
+                            <Label Text="{Binding ElevationGainM, StringFormat='Elevation: {0} m'}" />
+                            <Label Text="{Binding WeatherSummary}" />
+                            <HorizontalStackLayout Spacing="10">
+                                <Button Text="Edit"
+                                        Clicked="OnEditClicked"
+                                        CommandParameter="{Binding Id}" />
+                                <Button Text="Delete"
+                                        Clicked="OnDeleteClicked"
+                                        CommandParameter="{Binding Id}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <VerticalStackLayout Grid.Row="5" Spacing="8">
+            <Label Text="{Binding ErrorMessage}" TextColor="Red" />
+            <Button Text="Add Activity"
+                    Clicked="OnAddClicked" />
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

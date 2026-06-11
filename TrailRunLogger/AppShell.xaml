@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="TrailRunLogger.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:TrailRunLogger.Views"
+    Title="TrailRunLogger">
+
+    <TabBar>
+        <ShellContent
+            Title="Activities"
+            ContentTemplate="{DataTemplate views:ActivitiesPage}"
+            Route="ActivitiesPage" />
+        <ShellContent
+            Title="Tags"
+            ContentTemplate="{DataTemplate views:TagsPage}"
+            Route="TagsPage" />
+        <ShellContent
+            Title="Stats"
+            ContentTemplate="{DataTemplate views:StatsPage}"
+            Route="StatsPage" />
+        <ShellContent
+            Title="Settings"
+            ContentTemplate="{DataTemplate views:SettingsPage}"
+            Route="SettingsPage" />
+    </TabBar>
+
+</Shell>

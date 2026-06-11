@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:TrailRunLogger.ViewModels"
+             x:Class="TrailRunLogger.Views.SettingsPage"
+             x:DataType="viewModels:SettingsViewModel"
+             Title="{Binding Title}">
+    <VerticalStackLayout Padding="24" Spacing="16">
+        <Entry Placeholder="Export folder path"
+               Text="{Binding ExportFolderPath}"
+               IsEnabled="{Binding IsNotBusy}" />
+
+        <Button Text="Export activities (JSON)"
+                Command="{Binding ExportJsonCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+
+        <Button Text="Export activities (CSV)"
+                Command="{Binding ExportCsvCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+
+        <Entry Placeholder="CSV or JSON import file path"
+               Text="{Binding ImportFilePath}"
+               IsEnabled="{Binding IsNotBusy}" />
+
+        <Button Text="Import from path"
+                Command="{Binding ImportCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+
+        <Button Text="Import sample CSV"
+                Command="{Binding ImportSampleCsvCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+
+        <Button Text="Import sample JSON"
+                Command="{Binding ImportSampleJsonCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+
+        <Label Text="{Binding StatusMessage}" />
+
+        <Button Text="Logout"
+                Command="{Binding LogoutCommand}"
+                IsEnabled="{Binding IsNotBusy}" />
+    </VerticalStackLayout>
+</ContentPage>

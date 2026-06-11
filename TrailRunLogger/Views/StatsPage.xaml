@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:charts="clr-namespace:Microcharts.Maui;assembly=Microcharts.Maui"
+             xmlns:models="clr-namespace:TrailRunLogger.Models"
+             xmlns:viewModels="clr-namespace:TrailRunLogger.ViewModels"
+             x:Class="TrailRunLogger.Views.StatsPage"
+             x:DataType="viewModels:StatsViewModel"
+             Title="{Binding Title}">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+            <Label Text="{Binding Summary}" />
+            <Label Text="{Binding ActivityTotals}" />
+            <Label Text="{Binding Averages}" />
+            <Label Text="{Binding DistanceByType}" />
+            <Label Text="{Binding LongestRun}" />
+            <Label Text="{Binding BiggestElevation}" />
+            <Label Text="{Binding ErrorMessage}" TextColor="Red" />
+
+            <Label Text="Monthly km (last 12 months)" Style="{StaticResource SubHeadline}" />
+            <charts:ChartView HeightRequest="420"
+                              Chart="{Binding MonthlyKmChart}" />
+            <CollectionView ItemsSource="{Binding MonthlyKmBuckets}" SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:StatsBucket">
+                        <Grid ColumnDefinitions="*,Auto" Padding="0,4">
+                            <Label Grid.Column="0" Text="{Binding Label}" />
+                            <Label Grid.Column="1" Text="{Binding Value, StringFormat='{0:0.##} km'}" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <Label Text="Weekly km (last 12 weeks)" Style="{StaticResource SubHeadline}" />
+            <charts:ChartView HeightRequest="420"
+                              Chart="{Binding WeeklyKmChart}" />
+            <CollectionView ItemsSource="{Binding WeeklyKmBuckets}" SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="models:StatsBucket">
+                        <Grid ColumnDefinitions="*,Auto" Padding="0,4">
+                            <Label Grid.Column="0" Text="{Binding Label}" />
+                            <Label Grid.Column="1" Text="{Binding Value, StringFormat='{0:0.##} km'}" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

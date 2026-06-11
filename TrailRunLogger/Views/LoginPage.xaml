@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:TrailRunLogger.ViewModels"
+             x:Class="TrailRunLogger.Views.LoginPage"
+             x:DataType="viewModels:LoginViewModel"
+             Title="Login">
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+            <Label Text="TrailRunLogger" Style="{StaticResource Headline}" />
+
+            <Entry Placeholder="Username"
+                   Text="{Binding Username}"
+                   ClearButtonVisibility="WhileEditing"
+                   IsEnabled="{Binding IsNotBusy}" />
+
+            <Entry Placeholder="Password"
+                   Text="{Binding Password}"
+                   IsPassword="True"
+                   IsEnabled="{Binding IsNotBusy}" />
+
+            <Label Text="{Binding ErrorMessage}"
+                   TextColor="Red" />
+
+            <Button Text="Login"
+                    Command="{Binding LoginCommand}"
+                    IsEnabled="{Binding IsNotBusy}" />
+
+            <Button Text="Create account"
+                    Command="{Binding OpenRegisterCommand}"
+                    IsEnabled="{Binding IsNotBusy}" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
